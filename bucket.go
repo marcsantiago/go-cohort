@@ -1,7 +1,11 @@
 package cohorts
 
-// Bucket provides a string representation of the Bucket the cohort landed in
-type Bucket string
+type (
+	// Bucket provides a string representation of the Bucket the cohort landed in
+	Bucket string
+	// Buckets provides a []string representation
+	Buckets []string
+)
 
 const (
 	BucketA = "A"
